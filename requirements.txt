@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+gTTS
+schedule
+python-dotenv
+pytest
