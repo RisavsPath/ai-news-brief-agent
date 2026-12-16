@@ -47,4 +47,6 @@ The last command keeps running and sends a brief every day at 08:00.
 - It reads normal page text only. Pages behind a login, or built entirely with JavaScript, will not work.
 - AI summaries can be wrong. Check the source before relying on one.
 
+[legacy/newsbot.py](legacy/newsbot.py) is the original Telegram script this app grew out of. It is kept for reference only: it uses an older Gemini library and is not maintained.
+
 Run the tests with `python -m pytest`. They never contact a real service.
